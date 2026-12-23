@@ -1,0 +1,6 @@
+- insert:
+    - id: session-folder
+      name: '@local/dsh-session-folder'
+      config:
+        root: 工作区
+        prefix: 会话

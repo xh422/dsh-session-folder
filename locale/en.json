@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session folder",
+    "description": "Creates a dedicated folder for each new conversation and moves that conversation's working directory into it. By default the folder is created under the 工作区 directory of the session's original workspace (configure root and prefix in settings). Resumed, cleared, compacted, subagent, side, and forked sessions are left untouched. Folder names contain the local start time and a short session ID."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@local/dsh-session-folder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Creates a dedicated folder for each new conversation and moves its working directory into it.",
+  "license": "MIT",
+  "homepage": "https://github.com/xh422/dsh-session-folder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xh422/dsh-session-folder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xh422/dsh-session-folder/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
